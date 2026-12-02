@@ -9,12 +9,12 @@
   </clipPath>
   <rect x="22" y="44" width="356" height="7" rx="3.5" fill="#f1f5f9"/>
   <g clip-path="url(#bar-clip)">
-    <rect x="22.00" y="44" width="190.69" height="7" fill="#3b82f6"/>
-    <rect x="212.69" y="44" width="56.14" height="7" fill="#f59e0b"/>
-    <rect x="268.82" y="44" width="53.27" height="7" fill="#06b6d4"/>
-    <rect x="322.10" y="44" width="30.49" height="7" fill="#10b981"/>
-    <rect x="352.59" y="44" width="18.34" height="7" fill="#3178c6"/>
-    <rect x="370.92" y="44" width="4.33" height="7" fill="#8b5cf6"/>
+    <rect x="22.00" y="44" width="190.62" height="7" fill="#3b82f6"/>
+    <rect x="212.62" y="44" width="56.12" height="7" fill="#f59e0b"/>
+    <rect x="268.74" y="44" width="53.26" height="7" fill="#06b6d4"/>
+    <rect x="321.99" y="44" width="30.60" height="7" fill="#10b981"/>
+    <rect x="352.59" y="44" width="18.33" height="7" fill="#3178c6"/>
+    <rect x="370.93" y="44" width="4.33" height="7" fill="#8b5cf6"/>
   </g>
 
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
@@ -29,7 +29,7 @@
     <text x="40" y="133" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">5270 строк (15%)</text>
     <circle cx="212" cy="114" r="5" fill="#10b981"/>
     <text x="224" y="118" fill="#0f172a" font-size="13" font-weight="700">HTML &amp; CSS</text>
-    <text x="224" y="133" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">3016 строк (9%)</text>
+    <text x="224" y="133" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">3028 строк (9%)</text>
     <circle cx="28" cy="156" r="5" fill="#3178c6"/>
     <text x="40" y="160" fill="#0f172a" font-size="13" font-weight="700">TypeScript</text>
     <text x="40" y="175" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">1814 строк (5%)</text>
