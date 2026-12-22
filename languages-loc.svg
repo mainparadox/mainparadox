@@ -2,35 +2,35 @@
   <rect width="400" height="234" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
 
   <text x="22" y="32" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700">Codebase Breakdown</text>
-  <text x="378" y="31" text-anchor="end" fill="#2563eb" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">162.0K LOC</text>
+  <text x="378" y="31" text-anchor="end" fill="#2563eb" font-family="JetBrains Mono, monospace" font-size="12" font-weight="700">178.9K LOC</text>
 
   <clipPath id="bar-clip">
     <rect x="22" y="44" width="356" height="7" rx="3.5"/>
   </clipPath>
   <rect x="22" y="44" width="356" height="7" rx="3.5" fill="#f1f5f9"/>
   <g clip-path="url(#bar-clip)">
-    <rect x="22.00" y="44" width="210.87" height="7" fill="#3178c6"/>
-    <rect x="232.87" y="44" width="71.98" height="7" fill="#3b82f6"/>
-    <rect x="304.85" y="44" width="23.37" height="7" fill="#10b981"/>
-    <rect x="328.21" y="44" width="16.49" height="7" fill="#f59e0b"/>
-    <rect x="344.70" y="44" width="14.64" height="7" fill="#777bb4"/>
-    <rect x="359.35" y="44" width="11.60" height="7" fill="#06b6d4"/>
-    <rect x="370.95" y="44" width="5.60" height="7" fill="#8b5cf6"/>
+    <rect x="22.00" y="44" width="223.05" height="7" fill="#3178c6"/>
+    <rect x="245.05" y="44" width="65.18" height="7" fill="#3b82f6"/>
+    <rect x="310.23" y="44" width="21.18" height="7" fill="#10b981"/>
+    <rect x="331.41" y="44" width="14.93" height="7" fill="#f59e0b"/>
+    <rect x="346.34" y="44" width="13.26" height="7" fill="#777bb4"/>
+    <rect x="359.60" y="44" width="10.51" height="7" fill="#06b6d4"/>
+    <rect x="370.11" y="44" width="6.57" height="7" fill="#8b5cf6"/>
   </g>
 
   <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
     <circle cx="28" cy="72" r="5" fill="#3178c6"/>
     <text x="40" y="76" fill="#0f172a" font-size="13" font-weight="700">TypeScript</text>
-    <text x="40" y="91" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">95950 строк (59%)</text>
+    <text x="40" y="91" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">112068 строк (63%)</text>
     <circle cx="212" cy="72" r="5" fill="#3b82f6"/>
     <text x="224" y="76" fill="#0f172a" font-size="13" font-weight="700">Python</text>
-    <text x="224" y="91" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">32750 строк (20%)</text>
+    <text x="224" y="91" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">32750 строк (18%)</text>
     <circle cx="28" cy="114" r="5" fill="#10b981"/>
     <text x="40" y="118" fill="#0f172a" font-size="13" font-weight="700">HTML &amp; CSS</text>
-    <text x="40" y="133" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">10632 строк (7%)</text>
+    <text x="40" y="133" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">10640 строк (6%)</text>
     <circle cx="212" cy="114" r="5" fill="#f59e0b"/>
     <text x="224" y="118" fill="#0f172a" font-size="13" font-weight="700">JavaScript</text>
-    <text x="224" y="133" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">7502 строк (5%)</text>
+    <text x="224" y="133" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">7502 строк (4%)</text>
     <circle cx="28" cy="156" r="5" fill="#777bb4"/>
     <text x="40" y="160" fill="#0f172a" font-size="13" font-weight="700">PHP</text>
     <text x="40" y="175" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">6663 строк (4%)</text>
@@ -39,6 +39,6 @@
     <text x="224" y="175" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">5279 строк (3%)</text>
     <circle cx="28" cy="198" r="5" fill="#8b5cf6"/>
     <text x="40" y="202" fill="#0f172a" font-size="13" font-weight="700">R</text>
-    <text x="40" y="217" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">2546 строк (2%)</text>
+    <text x="40" y="217" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11">3303 строк (2%)</text>
   </g>
 </svg>
